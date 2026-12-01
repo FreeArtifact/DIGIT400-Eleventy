@@ -1,14 +1,18 @@
 ---
-title: Where to start
+title: Dissecting the Promise
 order: 2
 ---
+- "...the best we know how to produce..."
+- "...unbiased and objective..."
+- "...we do not accept payment for them..."
+- "...we believe it is important for everyone to have access to the best information and research..."
 
-A second section. Copy this file, rename it, and change the front matter to make another.
-
-### Headings in a section start at three hashes
+### 1. The best we know how to produce
 
 - One resource worth reading first
 - One tool worth trying
+
+
 
 <!--
 A second image inside a section is plain HTML. Don't indent the tags, and write
