@@ -11,6 +11,7 @@ order: 2
 
 - One resource worth reading first
 - One tool worth trying
+- Source citing poor results [here](https://gizmodo.com/google-search-results-are-getting-worse-study-finds-1851172943)
 
 
 
