@@ -1,8 +1,12 @@
 ---
-title: The Fall of Google
 layout: base.njk
 permalink: guide.html
 ---
+<div class="nav-bar">
+  <a href="index.html">Home</a>
+  <a class="current" href="guide.html">Guide</a>
+</div>
+
 {% set sections = collections.section | sort(false, false, "data.order") %}
 
 <main>

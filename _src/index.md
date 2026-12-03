@@ -2,6 +2,10 @@
 title: Home
 layout: base.njk
 ---
+<div class="nav-bar">
+  <a class="current" href="index.html">Home</a>
+  <a href="guide.html">Guide</a>
+</div>
 
 ## The Fall of Google
 ### A review of Google alternatives

@@ -10,3 +10,4 @@ There isn't one rule all browser. Keep in mind, Google has a pretty big head sta
 - Ethics
 
 sources will be engines and data
+design navbar like old google tabs
