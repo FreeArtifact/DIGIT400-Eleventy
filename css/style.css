@@ -1,10 +1,37 @@
 body {
     background-color: white;
+    margin: 0;
 }
+
 
 .nav-bar {
     display: flex;
-    gap: 10px;
+    gap: 15px;
+    background-color: gainsboro;
+    padding: 16px 20px;
+
+    & a {
+        width: 100px;
+        height: 25px;
+        text-align: center;
+        background-color: gainsboro;
+        margin-bottom: -16px;
+        /* border: 2px solid rgb(97, 97, 97); */
+        border-radius: 5px;
+        border-bottom-left-radius: 0;
+        border-bottom-right-radius: 0;
+        text-decoration: none;
+        color: black;
+        &.current {
+            background-color: #fff;
+        }
+    }
+
+    & a:hover {
+        transform: scaleY(1.2);
+        background-color: white;
+        color: red;
+    }
 }
 
 img {
