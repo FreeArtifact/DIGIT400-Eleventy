@@ -10,7 +10,9 @@ renderer.setSize(w, h);
 
 // INSERTING ASCII HERE
 // ASCII effect
-const effect = new AsciiEffect(renderer, " .:-=+*#%@", { invert: true });
+const effect = new AsciiEffect(renderer, " .:-=+*#%@", {
+  invert: true,
+});
 effect.setSize(w, h);
 effect.domElement.style.color = "white";
 effect.domElement.style.backgroundColor = "black";
@@ -34,9 +36,9 @@ camera.position.z = 2.25;
 const scene = new THREE.Scene();
 
 // Yay orbit controls
-const controls = new OrbitControls(camera, effect.domElement);
-controls.enableDamping = true;
-controls.dampingFactor = 0.03;
+// const controls = new OrbitControls(camera, effect.domElement);
+// controls.enableDamping = true;
+// controls.dampingFactor = 0.03;
 
 const geo = new THREE.IcosahedronGeometry(1.0, 2);
 const geo2 = new THREE.IcosahedronGeometry(1.25, 2);
@@ -58,14 +60,21 @@ wireMeshSmall.scale.setScalar(1.001);
 mesh.add(wireMeshSmall);
 scene.add(wireMesh);
 
-const hemiLight = new THREE.HemisphereLight(0xab006c, 0xe68e00);
-scene.add(hemiLight);
+// const hemiLight = new THREE.HemisphereLight(0xab006c, 0xe68e00);
+// scene.add(hemiLight);
+
+const light = new THREE.PointLight(0xffffff, 60, 20);
+light.position.set(2.5, 3, 2.5);
+scene.add(light);
 
 // calls repeated rendering
 function animate(t = 0) {
   requestAnimationFrame(animate);
   mesh.rotation.y = t * 0.0001;
-  wireMesh.rotation.y = t * 0.0001;
+  mesh.rotation.x = t * 0.0001;
+
+  wireMesh.rotation.y = t * 0.00005;
+  wireMesh.rotation.x = t * 0.00005;
   // mesh.scale.setScalar(Math.cos(t * 0.001) + 1.0);
   effect.render(scene, camera);
   controls.update();
