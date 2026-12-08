@@ -10,16 +10,31 @@
            minimum-scale=1.0">
      <meta http-equiv="X-UA-Compatible"
            content="ie=edge">
-     <title>Eleventy Site</title>
+     <title>The Fall of Google</title>
+     <style>
+            body {
+                overscroll-behavior: none;
+            }
+            *{
+                  margin: 0;
+                  padding: 0;
+            }
+            #container{
+                  width: 100vw;
+                  height: 100vh;
+                  border: 1px solid black;
+            }
+            canvas{
+                display: block;
+            }
+     </style>
      <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <div class="nav-bar">
-    <a href="index.html">Home</a>
-    <a href="guide.html">Issues Guide</a>
-  </div>
+      <div id="container"></div>
 
-    <!-- {{ content | safe }} -->
+      <script src="main.js"></script>
+    {{ content | safe }}
 
 </body>
 </html>
