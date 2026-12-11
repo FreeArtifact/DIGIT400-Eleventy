@@ -24,4 +24,4 @@ order: 4
 <img src="img/logo_green.png" alt="Ecosia's logo: the word 'Ecosia' in blocky avocado-green letters"/>
 </div>
 
-&emsp;If you would be so kind, pretend I wrote a lot of good stuff here.
+&emsp;If you would be so kind as to pretend I wrote a lot of good stuff here.

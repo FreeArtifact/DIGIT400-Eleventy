@@ -9,4 +9,4 @@ order: 3
 
 &emsp;However, there is a difference between good information and bad information.
 
-Source for good/bad info???
+placeholder...

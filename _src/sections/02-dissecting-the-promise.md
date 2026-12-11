@@ -13,11 +13,13 @@ order: 2
 
 - *"We believe it is important for everyone to have access to the best information and research..."*
 
-### 1. The best we know how to produce
+Informative information here...
+
+<!-- ### 1. The best we know how to produce
 
 - One resource worth reading first
 - One tool worth trying
-- Source citing poor results [here](https://gizmodo.com/google-search-results-are-getting-worse-study-finds-1851172943)
+- Source citing poor results [here](https://gizmodo.com/google-search-results-are-getting-worse-study-finds-1851172943) -->
 
 
 
