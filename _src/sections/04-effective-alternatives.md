@@ -24,5 +24,4 @@ order: 4
 <img src="img/logo_green.png" alt="Ecosia's logo: the word 'Ecosia' in blocky avocado-green letters"/>
 </div>
 
-sources will be engines and data
-design navbar like old google tabs
+&emsp;If you would be so kind, pretend I wrote a lot of good stuff here.

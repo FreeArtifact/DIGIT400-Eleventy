@@ -4,7 +4,7 @@ order: 1
 # To add a main image, delete the "#" at the start of the next three lines:
 image: img/google-1997.jpg
 image_alt: The blocky overly-saturated 1997 Google logo
-image_credit: Photo by Name, via Source
+# image_credit: Photo by Name, via Source
 ---
 &emsp;In 2015, Google's company was restructured, and they became a subsidiary of Alphabet Inc. At the same time, they removed their famous motto "Don't Be Evil," from the code of conduct.
 

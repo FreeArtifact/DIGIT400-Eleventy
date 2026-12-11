@@ -3,12 +3,15 @@ title: Dissecting the Promise
 order: 2
 ---
 
-Since then, founders Larry
+<!-- Since then, founders Larry -->
 
-- "...the best we know how to produce..."
-- "...unbiased and objective..."
-- "...we do not accept payment for them..."
-- "...we believe it is important for everyone to have access to the best information and research..."
+- *"The best we know how to produce"*
+
+- *"Unbiased and objective"*
+
+- *"We do not accept payment for them..."*
+
+- *"We believe it is important for everyone to have access to the best information and research..."*
 
 ### 1. The best we know how to produce
 
