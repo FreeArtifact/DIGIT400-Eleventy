@@ -5,6 +5,7 @@ body {
 
 img {
     height: 40vh;
+    justify-content: center;
 }
 
 section {
@@ -15,4 +16,55 @@ section {
 
 p {
     width: 60vw;
+}
+
+a {
+    color: lightblue;
+        &:hover {
+            color: grey;
+        }
+}
+
+h2 {
+    margin-top: 10vh;
+    text-decoration: underline;
+    font-size:  2rem;
+}
+
+h3 {
+    margin-top:  5vh;
+     border: 2px dotted gray;
+     padding: 20px 40px;
+    border-radius: 20px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    display: flex;
+    justify-content: center;
+        & a {
+            color: white;
+
+                &:hover {
+                    color: gray;
+                }
+        }
+}
+
+.baby-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 50vw;
+    margin-top: 10vh;
+    margin-bottom: 20px;
+        & img {
+            height: 200px;
+        }
 }

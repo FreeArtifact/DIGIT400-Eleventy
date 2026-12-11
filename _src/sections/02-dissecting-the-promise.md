@@ -2,6 +2,9 @@
 title: Dissecting the Promise
 order: 2
 ---
+
+Since then, founders Larry
+
 - "...the best we know how to produce..."
 - "...unbiased and objective..."
 - "...we do not accept payment for them..."
