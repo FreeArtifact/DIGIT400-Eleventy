@@ -6,7 +6,7 @@ image: img/google-1997.jpg
 image_alt: The blocky overly-saturated 1997 Google logo
 # image_credit: Photo by Name, via Source
 ---
-&emsp;In 2015, Google's company was restructured, and they became a subsidiary of Alphabet Inc. At the same time, they removed their famous motto "Don't Be Evil," from the code of conduct.
+&emsp;In 2015, Google's company was restructured, and they became a subsidiary of Alphabet Inc. In 2018, they removed their famous motto "Don't Be Evil," from the code of conduct entirely.
 
 &emsp;Why? What has happened to Google? And why should we care about our search engines?
 
