@@ -1,3 +1,12 @@
+@font-face {
+    font-family: bodyFont;
+    src:  url("../fonts/JetBrainsMono-Regular.woff2");
+}
+
+* {
+    font-family: bodyFont;
+}
+
 body {
     background-color: black;
     color: white;
@@ -54,6 +63,19 @@ li {
                     color: gray;
                 }
         }
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 5px;
+    & p {
+        margin: 0;
+        width: auto;
+    }
 }
 
 .baby-header {
