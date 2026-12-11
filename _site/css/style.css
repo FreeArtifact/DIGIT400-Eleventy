@@ -72,6 +72,7 @@ footer {
     align-items: center;
     justify-content: center;
     margin-bottom: 5px;
+    gap: 10px;
     & p {
         margin: 0;
         width: auto;
