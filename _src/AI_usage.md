@@ -6,4 +6,4 @@ layout: real_base.njk
 
 &emsp;So, for the sake of transparency, I did occasionally put my code into Gemini, or Claude, or whichever one was closest--because convenience is clearly what matters most to me--and the AI told me what to do and I did it. All the while, thinking to myself about how much of a tightrope these things are: how much good AI has done in diagnosing cancers, folding genes, figuring things out, and that all things are good in moderation. I fixed a bug in my JavaScript, and that was just another good that AI had done. Right? Another thing I can say maybe had a purpose.
 
-&emsp;Just a little rant.
+&emsp;Just a little rant. Essentially, my AI usage amounted to bug fixes when I couldn't figure it out after an extended period of work.
