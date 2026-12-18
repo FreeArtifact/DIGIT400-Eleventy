@@ -7,8 +7,6 @@ order: 2
 
 - *"The best we know how to produce"*
 
-- *"Unbiased and objective"*
-
 - *"We do not accept payment for them..."*
 
 - *"We believe it is important for everyone to have access to the best information and research..."*
@@ -18,7 +16,9 @@ order: 2
 
 <!-- Source citing poor results [here](https://gizmodo.com/google-search-results-are-getting-worse-study-finds-1851172943) -->
 
-### 2. Unbiased and objective
+### 2. We do not accept payment for them
+
+&emsp;So far as I can find right now, this remains true. While you can pay to be in the sponsored section, you can technically not pay to show up in the organic results. However, there has been a clear shift in opinion over the years. Originally, in the IPO letter I cited earlier (under the Don't Be Evil section) there was a lot of talk about how bad paid inclusion is. How it is one of those evils. Yet, it seems Google is taking this up in its other programs that bear the Google name like Google Hotel Finder and Google Flight Search, as per [this](https://martech.org/once-deemed-evil-google-now-embraces-paid-inclusion/) article. In it, Danny Sullivan even cites a discussion he had with Amit Singhal, the Google executive who oversees all of Google’s search products, and wouldn't you know: the decision, once more, came down to needing more data.
 
 
 
