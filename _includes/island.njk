@@ -11,6 +11,7 @@
      <meta http-equiv="X-UA-Compatible"
            content="ie=edge">
      <title>The Fall of Google</title>
+     <script type="module" src="../js/is-land.js"></script>
      <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
@@ -26,12 +27,20 @@
 
   <template data-island>
     <script type="module">
-      import { createApp } from './js/petite-vue.js'
+      import { createApp } from '../js/petite-vue.js'
       createApp().mount('#counter')
     </script>
   </template>
 
 </is-land>
+
+<is-land on:visible>
+  <template data-island>
+    <div id="scene-container"></div>
+    <script type="module" src="../js/island_three.js"></script>
+  </template>
+</is-land>
+
 
       {% include "layouts/footer.html" %}
 </body>

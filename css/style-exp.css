@@ -1,0 +1,88 @@
+@font-face {
+    font-family: bodyFont;
+    src:  url("../fonts/JetBrainsMono-Regular.woff2");
+}
+
+* {
+    font-family: bodyFont;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+.exp--container {
+    display: flex;
+    flex-direction: row;
+}
+
+p {
+    width: 60vw;
+}
+
+a {
+    color: lightblue;
+        &:hover {
+            color: grey;
+        }
+}
+
+h2 {
+    margin-top: 10vh;
+    text-decoration: underline;
+    font-size:  2rem;
+}
+
+h3 {
+    margin-top:  5vh;
+     border: 2px dotted gray;
+     padding: 20px 40px;
+    border-radius: 20px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    display: flex;
+    justify-content: center;
+        & a {
+            color: white;
+
+                &:hover {
+                    color: gray;
+                }
+        }
+}
+
+footer {
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    flex-direction: row;
+    width: 99vw;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 5px;
+    gap: 10px;
+    & p {
+        margin: 0;
+        width: auto;
+    }
+}
+
+.commons {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  font-size: 0.8rem;
+  margin-left: 1rem;
+  color: gray;
+    & a{
+        color: gray;
+    }
+}

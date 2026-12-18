@@ -11,11 +11,14 @@
      <meta http-equiv="X-UA-Compatible"
            content="ie=edge">
      <title>The Fall of Google</title>
+     <script type="module" src="../js/is-land.js"></script>
      <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
     
-    
+    <h2 style="margin-top: 1rem;">Experiments:</h2>
+<p>Here I've got some developmental experiments. As you can see, there's a little JavaScript counter along with a Three.JS scene. These are both inhabiting <em>islands</em>.</p>
+
 
 <is-land on:visible>
 
@@ -26,12 +29,20 @@
 
   <template data-island>
     <script type="module">
-      import { createApp } from './js/petite-vue.js'
+      import { createApp } from '../js/petite-vue.js'
       createApp().mount('#counter')
     </script>
   </template>
 
 </is-land>
+
+<is-land on:visible>
+  <template data-island>
+    <div id="scene-container"></div>
+    <script type="module" src="../js/island_three.js"></script>
+  </template>
+</is-land>
+
 
       <div class="commons"><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"></div>
 <footer>
