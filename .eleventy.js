@@ -6,6 +6,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("./_src/css/");
   eleventyConfig.addPassthroughCopy("./_src/img/");
   eleventyConfig.addPassthroughCopy("./_src/main.js/");
+  eleventyConfig.addPassthroughCopy("./_src/script-zot.js/");
   eleventyConfig.addPassthroughCopy("./_src/fonts/");
   eleventyConfig.addPassthroughCopy({
     "node_modules/@11ty/is-land/is-land.js": "js/is-land.js",
