@@ -28,5 +28,29 @@
     <p>|</p>   
     <a href="https://www.zotero.org/groups/6650812/a_beginners_guide_to_search_engines">Zotero Library</a>
 </footer>
+
+      <div class="last-updated">
+<strong>Page last updated:</strong>
+
+  <time class="fmt-date" datetime="2026-12-17T23:31:27-05:00">2026-12-17T23:31:27-05:00</time>
+
+&middot;
+<strong>Site last built:</strong>
+<time class="fmt-date" datetime="2026-12-18T07:30:39.388Z">2026-12-18T07:30:39.388Z</time>
+
+<is-land on:visible="">
+  <template data-island="">
+    <script type="module">
+      const fmt = new Intl.DateTimeFormat(undefined, {
+        dateStyle: "medium",
+        timeStyle: "short"
+      });
+      document.querySelectorAll("time.fmt-date").forEach((el) => {
+        el.textContent = fmt.format(new Date(el.getAttribute("datetime")));
+      });
+    </script>
+  </template>
+</is-land>
+</div>
 </body>
 </html>

@@ -15,7 +15,7 @@
 <body>
     
     <h2>Experiments:</h2>
-<p>Here I've got some developmental experiments. As you can see, there's a little JavaScript counter along with a Three.JS scene. These are both inhabiting <em>islands</em>. If you'd like to see my library gallery, go <a href="../gallery/">here</a>.</p>
+<p>Here I've got some developmental experiments. As you can see, there's a little JavaScript counter along with a Three.JS scene. These are both inhabiting <em>islands</em>. If you'd like to see my <strong>library gallery</strong>, go <a href="../gallery/">here</a>. You can also look at the <strong>automated gallery</strong> <a href="../gallery-auto/">here</a> (though it looks mostly the same).</p>
 <is-land on:visible="">
   <div id="counter" v-scope="{ count: 0 }">
     <p>Count: <span v-text="count"></span></p>
@@ -45,5 +45,29 @@
     <p>|</p>   
     <a href="https://www.zotero.org/groups/6650812/a_beginners_guide_to_search_engines">Zotero Library</a>
 </footer>
+
+      <div class="last-updated">
+<strong>Page last updated:</strong>
+
+  <time class="fmt-date" datetime="2026-12-18T02:02:32-05:00">2026-12-18T02:02:32-05:00</time>
+
+&middot;
+<strong>Site last built:</strong>
+<time class="fmt-date" datetime="2026-12-18T07:30:39.388Z">2026-12-18T07:30:39.388Z</time>
+
+<is-land on:visible="">
+  <template data-island="">
+    <script type="module">
+      const fmt = new Intl.DateTimeFormat(undefined, {
+        dateStyle: "medium",
+        timeStyle: "short"
+      });
+      document.querySelectorAll("time.fmt-date").forEach((el) => {
+        el.textContent = fmt.format(new Date(el.getAttribute("datetime")));
+      });
+    </script>
+  </template>
+</is-land>
+</div>
 </body>
 </html>
