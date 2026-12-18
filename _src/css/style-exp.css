@@ -72,7 +72,7 @@ li {
 
 footer {
     position: fixed;
-    bottom: 0;
+    bottom: 1rem;
     display: flex;
     flex-direction: row;
     width: 99vw;
@@ -84,6 +84,18 @@ footer {
         margin: 0;
         width: auto;
     }
+}
+
+.last-updated {
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    flex-direction: row;
+    width: 99vw;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 0.75rem;
 }
 
 .commons {
