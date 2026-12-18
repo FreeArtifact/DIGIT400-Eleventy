@@ -101,3 +101,9 @@ footer {
 #gallery {
     margin-bottom: 5vh;
 }
+
+.filters button.on {
+  font-weight: bold;
+  text-decoration: underline;
+  background-color:bisque;
+}
