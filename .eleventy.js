@@ -1,4 +1,6 @@
 const esbuild = require("esbuild");
+const { EleventyHtmlBasePlugin } = require("@11ty/eleventy");
+
 module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("_src/_includes/");
   eleventyConfig.addPassthroughCopy("./_src/css/");
@@ -24,11 +26,15 @@ module.exports = function (eleventyConfig) {
 
   // Re-run the build when the scene file changes during npm run start
   eleventyConfig.addWatchTarget("./_src/island_three.js");
+  // necessary to automatically prepend the prefix to internal links
+  eleventyConfig.addPlugin(EleventyHtmlBasePlugin);
 
   return {
     dir: {
       input: "_src",
       output: "_site",
     },
+    // prefix used by GitHub Pages, usually your project name
+    pathPrefix: "/DIGIT400-Eleventy/",
   };
 };
