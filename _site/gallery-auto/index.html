@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width,
+           user-scalable=no,
+           initial-scale=1.0,
+           maximum-scale=1.0,
+           minimum-scale=1.0">
+     <meta http-equiv="X-UA-Compatible" content="ie=edge">
+     <title>The Fall of Google</title>
+     <script type="module" src="../js/is-land.js"></script>
+     <link rel="stylesheet" href="../css/style-exp.css">
+</head>
+<body>
+    
+    <h2>Photos I've pinned on Pinterest:</h2>
+
+
+<is-land on:visible="">
+  <div id="gallery" v-scope="{ active: 'all' }">
+    <div class="filters">
+      <button @click="active = 'all'" :class="{ on: active === 'all' }" :aria-pressed="active === 'all'">All</button>
+      
+      <button @click="active = 'art'" :class="{ on: active === 'art' }" :aria-pressed="active === 'art'">art</button>
+      
+      <button @click="active = 'funny'" :class="{ on: active === 'funny' }" :aria-pressed="active === 'funny'">funny</button>
+      
+      <button @click="active = 'mushrooms'" :class="{ on: active === 'mushrooms' }" :aria-pressed="active === 'mushrooms'">mushrooms</button>
+      
+      <button @click="active = 'echo'" :class="{ on: active === 'echo' }" :aria-pressed="active === 'echo'">echo</button>
+      
+    </div>
+    <p aria-live="polite">Showing: <span v-text="active"></span></p>
+    
+    <section class="topic" v-show="active === 'all' || active === 'art'">
+      <h3>art</h3>
+      <div class="image--container">
+        
+        <figure>
+          <img src="../img/art/char1.png" alt="Artwork of a frog on their hind legs wearing a brown coat and a polka dot tie. The frog is holding a cup of coffee.">
+          <figcaption>char1</figcaption>
+        </figure>
+        
+        <figure>
+          <img src="../img/art/char2.png" alt="An artpiece of a bald man whose face is half covered by a long mask.">
+          <figcaption>char2</figcaption>
+        </figure>
+        
+      </div>
+    </section>
+    
+    <section class="topic" v-show="active === 'all' || active === 'funny'">
+      <h3>funny</h3>
+      <div class="image--container">
+        
+        <figure>
+          <img src="../img/funny/frog.jpg" alt="A grainy image of a rotund frog with its mouth open and tongue out.">
+          <figcaption>frog</figcaption>
+        </figure>
+        
+        <figure>
+          <img src="../img/funny/wearit.jpg" alt="A very simplistic drawn face wearing a strange hanging bright blue hat. Below, it says &#39;I like it so I wear it.&#39;">
+          <figcaption>wearit</figcaption>
+        </figure>
+        
+      </div>
+    </section>
+    
+    <section class="topic" v-show="active === 'all' || active === 'mushrooms'">
+      <h3>mushrooms</h3>
+      <div class="image--container">
+        
+        <figure>
+          <img src="../img/mushrooms/mush1.png" alt="A drawing of two mushrooms, one big one small. The small one is pointing up at the big mushroom&#39;s mustache.">
+          <figcaption>mush1</figcaption>
+        </figure>
+        
+        <figure>
+          <img src="../img/mushrooms/mush2.png" alt="A detailed artwork of a humanoid mushroom crouching on a stone.">
+          <figcaption>mush2</figcaption>
+        </figure>
+        
+      </div>
+    </section>
+    
+    <section class="topic" v-show="active === 'all' || active === 'echo'">
+      <h3>echo</h3>
+      <div class="image--container">
+        
+        <figure>
+          <img src="../img/echo/jack-unit.jpg" alt="A detailed render of the hand of &#39;Jack&#39; from the game Lone Echo.">
+          <figcaption>jack unit</figcaption>
+        </figure>
+        
+        <figure>
+          <img src="../img/echo/labor-unit.jpg" alt="A detailed render of the hand of a labor unit in the game Lone Echo.">
+          <figcaption>labor unit</figcaption>
+        </figure>
+        
+      </div>
+    </section>
+    
+  </div>
+
+  <template data-island="">
+    <script type="module">
+      import { createApp } from '../js/petite-vue.js'
+      createApp().mount('#gallery')
+    </script>
+  </template>
+</is-land>
+
+      <div class="commons"><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"></div>
+<footer>
+    <a href="../index.html">Guide</a>
+    <p>|</p>
+    <a href="/DIGIT400-Eleventy/experiments/">Experiments</a>
+    <p>|</p>
+    <a href="/DIGIT400-Eleventy/AI_usage/">AI Usage</a> 
+    <p>|</p>   
+    <a href="https://www.zotero.org/groups/6650812/a_beginners_guide_to_search_engines">Zotero Library</a>
+</footer>
+</body>
+</html>

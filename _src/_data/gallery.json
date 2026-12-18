@@ -1,0 +1,50 @@
+{
+  "art": [
+    {
+      "file": "char1.png",
+      "caption": "char1",
+      "alt": "Artwork of a frog on their hind legs wearing a brown coat and a polka dot tie. The frog is holding a cup of coffee."
+    },
+    {
+      "file": "char2.png",
+      "caption": "char2",
+      "alt": "An artpiece of a bald man whose face is half covered by a long mask."
+    }
+  ],
+  "funny": [
+    {
+      "file": "frog.jpg",
+      "caption": "frog",
+      "alt": "A grainy image of a rotund frog with its mouth open and tongue out."
+    },
+    {
+      "file": "wearit.jpg",
+      "caption": "wearit",
+      "alt": "A very simplistic drawn face wearing a strange hanging bright blue hat. Below, it says 'I like it so I wear it.'"
+    }
+  ],
+  "mushrooms": [
+    {
+      "file": "mush1.png",
+      "caption": "mush1",
+      "alt": "A drawing of two mushrooms, one big one small. The small one is pointing up at the big mushroom's mustache."
+    },
+    {
+      "file": "mush2.png",
+      "caption": "mush2",
+      "alt": "A detailed artwork of a humanoid mushroom crouching on a stone."
+    }
+  ],
+  "echo": [
+    {
+      "file": "jack-unit.jpg",
+      "caption": "jack unit",
+      "alt": "A detailed render of the hand of 'Jack' from the game Lone Echo."
+    },
+    {
+      "file": "labor-unit.jpg",
+      "caption": "labor unit",
+      "alt": "A detailed render of the hand of a labor unit in the game Lone Echo."
+    }
+  ]
+}

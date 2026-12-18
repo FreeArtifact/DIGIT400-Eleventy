@@ -4,7 +4,7 @@ layout: island.njk
 
 ## Experiments:
 
-Here I've got some developmental experiments. As you can see, there's a little JavaScript counter along with a Three.JS scene. These are both inhabiting *islands*. If you'd like to see my library gallery, go [here](../gallery/).
+Here I've got some developmental experiments. As you can see, there's a little JavaScript counter along with a Three.JS scene. These are both inhabiting *islands*. If you'd like to see my **library gallery**, go [here](../gallery/). You can also look at the **automated gallery** [here](../gallery-auto/) (though it looks mostly the same).
 
 <is-land on:visible>
 
